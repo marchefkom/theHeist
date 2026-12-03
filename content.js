@@ -93,21 +93,21 @@ window.HEIST = {
     3: { date: 3, versions: {
       A: { title: "He Heard You", p: [
         "Thursday morning. Kasia left before sunrise on what her calendar calls \"a business trip\" and what she calls \"a pit of misery\". Tobi is alone in the flat, coffee in one hand, packing for Aachen with the other, because tonight, after work, he goes west.",
-        "Then: a clink. From the kitchen.",
+        "Then: a clink. From Kasia's desk.",
         "Not a loud one. The small, precise clink of glass against glass. The sound of something that wants to be noticed but would never admit it. Tobi gets a sinking feeling. Or rather, a clinking one.",
         "Yesterday, Tobi didn't keep quiet. He let somebody know he was on to them. And it seems somebody heard.",
-        "There is nobody in the kitchen. There is nobody in the flat. But the cupboard door, the one with the beer glasses, is open by exactly one finger's width.",
+        "There is nobody at the desk. There is nobody in the flat. But Kasia's snow globe is still swirling, as if something small and glassy just bumped into it. The T-rex in the Christmas hat stares out through the snow. He saw everything. He isn't talking.",
         "Tobi zips up his bag. Of all the families in the Rhineland, why his?",
-        "<b>Check the cupboard before you go.</b>"
+        "<b>Look behind the snow globe before you go.</b>"
       ] },
       B: { title: "He Saw Through You", p: [
         "Thursday morning. Kasia left before sunrise on what her calendar calls \"a business trip\" and what she calls \"a pit of misery\". Tobi is alone in the flat, coffee in one hand, packing for Aachen with the other, because tonight, after work, he goes west.",
-        "Then: a clink. From the kitchen.",
+        "Then: a clink. From Kasia's desk.",
         "Not a loud one. The small, precise clink of glass against glass.",
         "Yesterday, Tobi was careful. He said nothing, showed nothing, looked like a man with no interest whatsoever in small glasses. And still, somebody has seen straight through him. Which is rich, coming from something transparent.",
-        "There is nobody in the kitchen. But the cupboard door, the one with the beer glasses, is open by exactly one finger's width.",
+        "There is nobody at the desk. But Kasia's snow globe is still swirling, as if something small and glassy just bumped into it. The T-rex in the Christmas hat stares out through the snow. He saw everything. He isn't talking.",
         "Tobi zips up his bag. Of all the families in the Rhineland, why his?",
-        "<b>Check the cupboard before you go.</b>"
+        "<b>Look behind the snow globe before you go.</b>"
       ] }
     },
     choices: ["Answer whoever wrote this", "Set a trap for whoever left it"] },
