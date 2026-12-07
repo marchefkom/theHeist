@@ -200,17 +200,17 @@ window.HEIST = {
 
     7: { date: 7, versions: {
       A: { title: "The Past", p: [
-        "Monday morning. Last night, Nikolaus made it after all. Next to the socks in Tobi's shoe was a pack of sticker paper for his mini printer. Forensic equipment, Nikolaus-style. Somebody up north clearly knows there's evidence to print.",
+        "Monday morning. Last night, Nikolaus made it after all. Next to the socks in Tobi's shoe was a pack of sticker paper for his mini printer. Forensic equipment, Nikolaus-style. Somebody up north clearly knows there's evidence to print. And the socks are for the long, cold hours of investigation ahead, because a detective can't afford cold feet.",
         "And the other gift is standing in the kitchen, catching the morning light. A proper Altbier glass, 0.25 litres, a little scratched, with a strip of paper taped to its side: <em>Herr Becher, Düsseldorf, retired.</em>",
    "Next to him, a card signed N. Tobi has already read it twice.",
-        "Herr Becher started out at Schumacher, the oldest Altbier pub still running, and has watched Köbes at work since 1895, give or take. He has seen everything. Including Herr Klein.",
+        "Herr Becher started out at Zum Schlüssel on the Bolkerstraße, the longest bar in the world, and has watched Köbes at work since 1895, give or take. He has seen everything. Including Herr Klein.",
         "\"Klein,\" says Herr Becher, in the voice of a glass who has been to too many funerals of other glasses. \"Always the smallest on the tray. Every evening, the Köbes would load him up next to the real glasses, and every evening the guests would hold him up and say: is that it? He has spent 0.2 litres of life proving he isn't small. Now he wants your Christmas small too. Misery loves a smaller glass.\"",
         "Then he adds, darkly: \"And never trust a glass that comes in a Kranz. Nobody needs that many friends.\""
       ], widget: "mugshot",
         after: ["<b>Print the mugshot and stick it on the fridge.</b> The evidence wall is open. Herr Becher takes up his post beside it, and does not blink, because he can't."] },
       B: { title: "The Weakness", p: [
-        "Monday morning. Last night, Nikolaus made it after all. Next to the socks in Tobi's shoe was a pack of sticker paper for his mini printer. Forensic equipment, Nikolaus-style. Somebody up north clearly knows there's evidence to print.",
-        "And the other gift is standing in the kitchen. A proper Altbier glass, 0.25 litres, a little scratched, with a strip of paper taped to its side: <em>Herr Becher, Düsseldorf, retired.</em> He started out at Schumacher, the oldest Altbier pub still running, and has watched Köbes at work since 1895, give or take.",
+        "Monday morning. Last night, Nikolaus made it after all. Next to the socks in Tobi's shoe was a pack of sticker paper for his mini printer. Forensic equipment, Nikolaus-style. Somebody up north clearly knows there's evidence to print. And the socks are for the long, cold hours of investigation ahead, because a detective can't afford cold feet.",
+        "And the other gift is standing in the kitchen. A proper Altbier glass, 0.25 litres, a little scratched, with a strip of paper taped to its side: <em>Herr Becher, Düsseldorf, retired.</em> He started out at Zum Schlüssel on the Bolkerstraße, the longest bar in the world, and has watched Köbes at work since 1895, give or take.",
         "Next to him, a card signed N. Tobi has already read it twice.",
         "\"You want to beat Klein?\" says Herr Becher. \"Then know what he can't stand. Two things. Being underestimated. And being anywhere near flavour.\"",
         "He lets that settle.",
