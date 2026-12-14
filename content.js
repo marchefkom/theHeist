@@ -454,34 +454,41 @@ window.HEIST = {
     choices: ["Hunt him down now", "Prepare the ambush for the 23rd"] },
 
     16: { date: 16, versions: {
-      A: { title: "The Hunt", p: [
-        "Kasia has gone home to Poznań, to have Christmas with her own family a week early, since on the 24th she'll be at the big table in Roetgen. Tobi stays in Berlin and hunts alone.",
-        "The facts: Herr Klein boards in Berlin on the 23rd. Which means that right now, he's somewhere in Berlin. Why wait a week, when you can grab him first?",
-        "The Köbes's phone still holds Herr Klein's train account, and the account remembers everything. Not just the big trip on the 23rd. Dozens of little ones, all S-Bahn: Friedrichstraße, Jannowitzbrücke, Ostkreuz, Alexanderplatz, Warschauer Straße. Herr Klein gets around.",
-        "So after work, Tobi sets off to check every one of them.",
-        "At Friedrichstraße, the S-Bahn is cancelled. At Alexanderplatz: <em>+20 min.</em> At Ostkreuz, a train pulls in, stops, and announces that it is now running in reverse carriage order, which is the Bahn's way of saying the train exists but has decided to face the other way. At Jannowitzbrücke: replacement bus. At Warschauer Straße, Tobi waits so long he starts to recognise the pigeons.",
-        "Delays happen. In Berlin, a late S-Bahn is practically a landmark. But not like this. Every single train, on every single line Herr Klein has ever used, one after another, in perfect order.",
-        "Even for the S-Bahn, that is suspiciously consistent.",
-        "Tobi is on track. The trains, apparently, are not."
+      A: { title: "Eastbound", p: [
+        "Kasia is going home to Poznań, to have Christmas with her own family a week early, since on the 24th she'll be at the big table in Roetgen. This year, Tobi goes with her. So does the case.",
+        "Herr Becher stays behind to guard the evidence wall. \"Glasses don't travel,\" he says. \"It's how we stay glasses.\"",
+        "On the train east, Tobi opens Herr Klein's train account on the Köbes's phone. It remembers everything. Not just the big trip on the 23rd. Dozens of little ones: Friedrichstraße, Ostkreuz, Alexanderplatz, Warschauer Straße. Herr Klein gets around.",
+        "And every train he has ever taken, it turns out, is late today. Including this one.",
+        "Berlin Hauptbahnhof: late. Ostbahnhof: later. Somewhere near Erkner, the train stops in a field to wait for a connecting train nobody has ever seen. At every station, the same voice, the same apology, a different number of minutes.",
+        "Delays happen. On this line, a late train is practically a tradition. But not like this. Every single delay, one after another, in perfect order, all the way to the border.",
+        "Then the train crosses the Oder. The announcements switch to Polish. The train is still a bit late, but now it's just late. Nothing personal.",
+        "Tobi is on track. The trains, apparently, are not.",
+        "<b>Tonight, someone at the table has a letter for you.</b>"
       ], choices: ["Expose the mole", "Turn the delays against him"] },
       B: { title: "The Ambush Plan", p: [
-        "Kasia has gone home to Poznań, to have Christmas with her own family a week early, since on the 24th she'll be at the big table in Roetgen. Tobi and Herr Becher plan alone at home.",
-        "\"You don't fight Klein on the 23rd,\" says Herr Becher. \"You can't. Wagen 7 will be full of his Köbes, and he never lets go of that barrel. You swap it. A decoy. Same barrel on the outside, something else on the inside. He rides on to Cologne guarding a fake, and we get off with the Spirit.\"",
-        "It's a good plan. It's a logistics plan. Tobi wants to tell Kasia.",
-        "He calls her. She picks up on the train to Poznań. \"Hi, so, listen,\" he says, \"Herr Becher thinks we should…\"",
-        "A click. And then, instead of Kasia, a voice Tobi knows far too well:",
+        "Kasia is going home to Poznań, to have Christmas with her own family a week early, since on the 24th she'll be at the big table in Roetgen. This year, Tobi goes with her. So does the case.",
+        "Herr Becher stays behind to guard the evidence wall. \"Glasses don't travel,\" he says. \"It's how we stay glasses.\"",
+        "But before they leave, he lays out the plan. \"You don't fight Klein on the 23rd. You can't. Wagen 7 will be full of his Köbes, and he never lets go of that barrel. You swap it. A decoy. Same barrel on the outside, something else on the inside. He rides on to Cologne guarding a fake, and we get off with the Spirit.\"",
+        "It's a good plan. It's a logistics plan. Somewhere after Ostbahnhof, Tobi calls Herr Becher to go through it one more time.",
+        "\"Hi, so, listen,\" he says, \"about the swap…\"",
+        "A click. And then, instead of Herr Becher, a voice Tobi knows far too well:",
         "<em class=\"ann\">„Information zu Ihrem Gespräch: Dieses Gespräch endet hier. Wir bitten um Entschuldigung.\"</em>",
         "The line goes dead. He tries again.",
         "<em class=\"ann\">„Der gewünschte Gesprächspartner ist zurzeit nicht erreichbar.\"</em>",
         "He tries a third time. The same voice:",
-        "<em class=\"ann\">„Ihre Verbindung nach Posen verzögert sich auf unbestimmte Zeit.\"</em>",
-        "Somebody is listening. And whoever it is, they speak fluent Deutsche Bahn."
+        "<em class=\"ann\">„Ihre Verbindung verzögert sich auf unbestimmte Zeit.\"</em>",
+        "Somebody is listening. And whoever it is, they speak fluent Deutsche Bahn.",
+        "Then the train crosses the Oder. Tobi tries once more. Herr Becher picks up on the first ring, clear as a freshly polished glass. \"Interesting,\" says Herr Becher. \"The voice doesn't cross the Oder.\"",
+        "<b>Tonight, someone at the table has a letter for you.</b>"
       ], choices: ["Find out who's doing this", "Fight back with delays of your own"] }
     } },
 
     17: { date: 17, versions: {
       A: { title: "The Announcements", p: [
-        "Tobi makes a list. Five stations from last night. Five delay announcements, all in the same smug voice, all with the same tiny pause before the number, as if the speaker were enjoying it:"
+        "Poznań, Thursday. Herr Becher's network reaches further than Tobi thought. It has a man here: <b>Pan Kufel</b>. Half a litre, thick glass, a handle like a fist. He serves Fortuna Czarne and nothing else, and he has never once taken Herr Klein seriously.",
+        "\"In Poland,\" says Pan Kufel, \"0.2 is not a beer. It's a shot.\"",
+        "Fortuna, Tobi learns, is older here than at home: a brewery in Miłosław, brewing since 1889, six years before his club was founded. Some names are just meant to stick together.",
+        "Tobi shows him the list he made on the train. Five delay announcements, all in the same smug voice, all with the same tiny pause before the number, as if the speaker were enjoying it:"
       ], widget: "announcements",
         gate: { q: "Who is the mole working for? (one word)", a: ["KOELN", "KÖLN", "KOLN", "COLOGNE"], hint: "11 = K. The alphabet has 26 letters." },
         after: [
@@ -489,21 +496,26 @@ window.HEIST = {
           "So that's why every train was late. It wasn't bad luck, and it wasn't even the usual chaos. <b>The Deutsche Bahn is working for Herr Klein.</b>",
           "Not the drivers, not the conductors, not the woman in the Bordbistro. The voice. The voice of the station announcements, the one every German has heard ten thousand times. \"Wir bitten um Entschuldigung.\" It has never meant it. Herr Klein has the Bahn's own voice in his pocket, and it delays every train Tobi needs.",
           "The mole was hiding in plain sound.",
-          "Herr Becher, who has spent 130 years in train stations' worth of pubs, isn't even surprised. \"Of course,\" he says. \"Who else is always late, never sorry and always from somewhere else?\""
+          "Herr Becher, on the phone from Berlin, isn't even surprised. \"Of course,\" he says. \"Who else is always late, never sorry and always from somewhere else?\"",
+          "Pan Kufel just shrugs his handle. \"Then you're safe here. That voice never learned Polish.\""
         ],
         choices: ["Call his bluff", "Wait for his next move"] },
       B: { title: "The Counter-Delay", p: [
-        "Tobi still doesn't know who cut off his call to Kasia. He only knows what it sounded like: a station announcement. A voice that apologised for ending it.",
+        "Poznań, Thursday. Herr Becher's network reaches further than Tobi thought. It has a man here: <b>Pan Kufel</b>. Half a litre, thick glass, a handle like a fist. He serves Fortuna Czarne and nothing else, and he has never once taken Herr Klein seriously.",
+        "\"In Poland,\" says Pan Kufel, \"0.2 is not a beer. It's a shot.\"",
+        "Fortuna, Tobi learns, is older here than at home: a brewery in Miłosław, brewing since 1889, six years before his club was founded. Some names are just meant to stick together.",
+        "Tobi still doesn't know who is behind the delays. He only knows what it sounds like: a station announcement. A voice that apologises and never means it.",
         "Whoever it is, they fight with delays. And whoever it is, they're on Herr Klein's side. Fine. Two can play that game. Tobi is a logistics man. He knows exactly how to make something not arrive.",
-        "Herr Klein has henchmen in Berlin: Köbes, drivers, the little glasses who did the dirty work in the warehouse. Tobi books them all a trip. Berlin to Cologne. Regional trains only, change in Magdeburg, Hannover, Hamm and Hagen, never more than four minutes to make a connection.",
-        "Then he puts each ticket in an envelope with an order, in the smallest, most upright handwriting he can manage: <em>Report to Cologne at once. Take exactly this train. Herr Klein, 0,2 l</em> A Köbes never asks. He just follows orders.",
+        "Herr Klein has henchmen in Berlin: Köbes, drivers, the little glasses who did the dirty work in the warehouse. From a safe table in Poznań, Tobi books them all a trip. Berlin to Cologne. Regional trains only, change in Magdeburg, Hannover, Hamm and Hagen, never more than four minutes to make a connection.",
+        "Then he sends each of them an order, in the smallest, most upright handwriting he can manage: <em>Report to Cologne at once. Take exactly this train. Herr Klein, 0,2 l</em> A Köbes never asks. He just follows orders.",
         "They board this morning.",
         "They are never heard from again.",
         "A one-way ticket to nowhere. Also known as a Regionalbahn.",
-        "And somebody is furious. At 16:12, every station in Berlin plays the same announcement, in a voice shaking with rage: \"Sehr geehrte Fahrgäste, wir bitten NICHT um Entschuldigung.\"",
-        "Tobi knows that voice. He's heard it all month. In Hamm, holding a whole train for Nikolaus. On every platform where his train didn't come. On his phone, ending his call.",
-        "That's when it clicks. The mole isn't a person. It's the voice of the station announcements, the one voice in Germany that is everywhere, always late and never sorry. <b>The Deutsche Bahn is working for Herr Klein.</b> That's why every train Tobi needed was late, and why the station voice cut into his call to Kasia.",
-        "The mole was hiding in plain sound."
+        "And somebody is furious. Herr Becher calls from Berlin: at 16:12, every station in the city played the same announcement, in a voice shaking with rage. \"Sehr geehrte Fahrgäste, wir bitten NICHT um Entschuldigung.\"",
+        "Tobi knows that voice. He's heard it all month. In Hamm, holding a whole train for Nikolaus. On every platform where his train didn't come. Yesterday, all the way to the Oder.",
+        "That's when it clicks. The mole isn't a person. It's the voice of the station announcements, the one voice in Germany that is everywhere, always late and never sorry. <b>The Deutsche Bahn is working for Herr Klein.</b> That's why every train Tobi needed was late, and why the voice went quiet the moment the train crossed into Poland.",
+        "The mole was hiding in plain sound.",
+        "Pan Kufel just shrugs his handle. \"Then you're safe here. That voice never learned Polish.\""
       ], choices: ["Go on the offensive", "Lie low"] }
     } },
 
@@ -515,7 +527,7 @@ window.HEIST = {
       ], widget: "photo" },
       B: { title: "Herr Klein Writes First", p: [
         "Tobi lies low. He doesn't have to wait long.",
-        "Friday evening, the Köbes's phone lights up in the kitchen. Unknown number.",
+        "Friday evening, the Köbes's phone lights up in Tobi's pocket. Unknown number.",
         "Of course. The Köbes Tobi let go on Tuesday went straight back to Herr Klein, and a Köbes reports everything. Herr Klein knows exactly whose hands that phone is in now. This message isn't for his Köbes. It's for Tobi.",
         "A photo. And under it, in Herr Klein's tiny letters:",
         "<em>\"Grüße vom Weihnachtsmarkt am Dom! Home at last, and your Spirit with me. That ticket you found in my Bummelbahn account, the 23rd, Wagen 7? A decoy, Altbier boy. You can stop looking.\"</em>"
@@ -528,13 +540,13 @@ window.HEIST = {
       "And the longer he looks, the less it fits. The Christmas market by the cathedral is on a square, between stone and souvenir shops. This one is right on a river.",
       "Then the bridge in the background. Cologne's railway bridge over the Rhine is steel, a long grey arch covered in love locks. This one is old brick, arch after arch, with a lit-up train rattling across it.",
       "And one more thing. A man who is safely home with his loot doesn't write to tell you to stop looking. People only say \"you can stop looking\" when they're worried you'll find something.",
-      "Herr Becher, who has been reading over Tobi's shoulder, says nothing. But he has the look of a glass who has seen a lot of bluffs in his time, and is now looking at another one."
+      "Pan Kufel, who has been reading over Tobi's shoulder, says nothing. But he has the look of a mug who has seen a lot of bluffs in his time, and is now looking at another one."
     ],
     choices: ["Look closely at the photo", "Answer him"] },
 
     19: { date: 19, versions: {
       A: { title: "The Background", p: [
-        "Herr Becher has never trusted photographs. \"Every picture remembers where it was taken,\" he says. \"You just have to ask it.\"",
+        "Herr Becher, on the phone from Berlin, has never trusted photographs. \"Every picture remembers where it was taken,\" he says. \"You just have to ask it.\"",
         "Tobi opens the photo again."
       ], widget: "photo-info",
         gate: { q: "Where was the photo really taken?", a: ["HOLZMARKT", "JANNOWITZ", "BERLIN", "SPREE", "HEISSA"], hint: "Tap the ⓘ. Copy the coordinates into your map app." },
@@ -543,31 +555,36 @@ window.HEIST = {
           "A glass from Cologne has never heard of metadata.",
         "Herr Klein has been caught Spree-handed.",
           "Herr Klein never left Berlin. The \"Cologne\" photo, the \"decoy booking\": all a bluff to make Tobi give up on the train. He's here, and the booking is real. On the 23rd, he'll be in Wagen 7.",
-          "And so will you."
+          "And so will you.",
+          "<b>Tonight, at dinner, look under the Christmas tree.</b> Pan Kufel has left something for you."
         ],
         choices: ["Build the decoy barrel", "Prepare the bait"] },
       B: { title: "The Pun-off", p: [
         "Tobi doesn't argue. He answers in kind. Three languages, one pun, perfectly suited to a glass:",
-        "<em>\"I see right through you. Ich durchschaue dich. Przejrzałem cię.\"</em>",
+        "<em>\"I see right through you. Ich durchschaue dich. Przejrzałem cię.\"</em> (Pan Kufel checked the Polish.)",
         "It's the same joke in all three. Herr Klein, who speaks only Kölsch and a little bit of Hochdeutsch when he has to, can't stand not getting a joke. So he does what he always does when something is too big for him: he looks it up.",
         "He opens a translation app. The app, being helpful, asks: <em>„Übersetzer möchte deinen Standort verwenden.\"</em> Herr Klein, being Herr Klein, taps \"Erlauben\" without reading.",
-        "And the Köbes's phone in Tobi's kitchen shows a new notification. <em>Shared location: Berlin-Mitte, Holzmarktstraße.</em>",
-        "Herr Klein never left Berlin. The photo, the cathedral that wasn't there, the \"decoy booking\": all a bluff to make Tobi give up on the train. He's here, and the booking is real. On the 23rd, he'll be in Wagen 7 himself."
+        "And the Köbes's phone in Tobi's pocket shows a new notification. <em>Shared location: Berlin-Mitte, Holzmarktstraße.</em>",
+        "Herr Klein never left Berlin. The photo, the cathedral that wasn't there, the \"decoy booking\": all a bluff to make Tobi give up on the train. He's here, and the booking is real. On the 23rd, he'll be in Wagen 7 himself.",
+        "<b>Tonight, at dinner, look under the Christmas tree.</b> Pan Kufel has left something for you."
       ], choices: ["Prepare a fake barrel", "Offer him something he can't resist"] }
     } },
 
     20: { date: 20, versions: {
       A: { title: "The Decoy", p: [
-        "Herr Becher explains the plan, slowly, the way you explain a forklift to an intern.",
+        "Sunday. The train back west. Rzepin, then the Oder, and before the platform at Frankfurt (Oder) has even ended: <em class=\"ann\">„Sehr geehrte Fahrgäste, willkommen in Deutschland. Unsere Weiterfahrt verzögert sich.\"</em> The voice is back. So is the plan.",
+        "Back home that evening, Herr Becher explains the plan, slowly, the way you explain a forklift to an intern.",
         "\"Klein never lets go of his Pittermännchen. Wagen 7 will be full of his Köbes. If you grab the barrel, there's a fight on a moving train, someone pulls the emergency brake, and you spend Christmas in Bielefeld. Nobody deserves that. So we don't grab. We swap.\"",
         "The decoy arrives through Herr Becher's network the same evening: a small Düsseldorf oak cask, the kind they still tap with a wooden mallet in the Altstadt. On the outside, painted and labelled and scuffed, it is an exact copy of a Cologne Pittermännchen. On the inside, it's full of Altbier.",
         "\"Why not water?\" asks Tobi.",
         "\"Because,\" says Herr Becher, and for the first time in 130 years, he smiles, \"on the 23rd, somewhere in Cologne, someone is going to tap that barrel in front of a lot of people.\"",
         "Logistics, finally, at its finest. Herr Klein won't notice until it's far too late, and far too tasty.",
         "\"You still think this is about beer,\" says Herr Becher. \"It never was. Ask yourself what your family has that he doesn't.\"",
-        "The perfect cask of mistaken identity."
+        "The perfect cask of mistaken identity.",
+        "<b>Tonight at 19:30, Fortuna plays Rot-Weiss Essen.</b> A week ago, Tobi had one Fortuna. Now he has two."
       ], choices: ["Celebrate early", "Keep watch"] },
       B: { title: "The Bait", p: [
+        "Sunday. The train back west. Rzepin, then the Oder, and before the platform at Frankfurt (Oder) has even ended: <em class=\"ann\">„Sehr geehrte Fahrgäste, willkommen in Deutschland. Unsere Weiterfahrt verzögert sich.\"</em> The voice is back. So is the plan.",
         "\"Klein never lets go of his barrel,\" says Herr Becher. \"Unless he's distracted. And there is exactly one thing in this world that distracts him.\"",
         "He pauses for effect.",
         "\"Me.\"",
@@ -576,7 +593,8 @@ window.HEIST = {
         "\"Aren't you afraid?\" Tobi asks.",
         "\"I've been in Düsseldorf pubs on carnival Monday,\" says Herr Becher. \"Nothing frightens me any more.\"",
         "\"You still think this is about beer,\" says Herr Becher. \"It never was. Ask yourself what your family has that he doesn't.\"",
-        "A glass half full of courage, and the other half too."
+        "A glass half full of courage, and the other half too.",
+        "<b>Tonight at 19:30, Fortuna plays Rot-Weiss Essen.</b> A week ago, Tobi had one Fortuna. Now he has two."
       ], choices: ["Take tomorrow off", "Stay on guard"] }
     } },
 
@@ -631,7 +649,7 @@ window.HEIST = {
         "Overnight, the board at the Uerige has been turned round. The network passes on the other side, just two words: <span class=\"stamp\">hütt Sticke</span> Today, the secret. Today, we strike.",
         "Berlin Hbf. The ICE is late, of course, and when it finally rolls in, the carriages are in reverse order, of course, so half the platform has to run the length of the train with their suitcases. Tobi doesn't mind. Somewhere on this train sits Herr Klein, 0.2 litres, with the Spirit in a barrel on his lap.",
         "You find your seats, stow your bags, the doors beep, and Berlin starts sliding past the window. Wagen 7 is a few carriages down.",
-        "Herr Becher is already on board. He doesn't travel in bags. He went ahead the old way, glass to glass through the network, and spent the night on the shelf in the Bordbistro, polished and filled with Christmas Altbier. He's the bait, and bait should look its best.",
+        "Herr Becher is already on board. He doesn't travel in bags. Glasses don't travel, as a rule. For the Spirit, he made an exception. He went ahead the old way, glass to glass through the network, and spent the night on the shelf in the Bordbistro, polished and filled with Christmas Altbier. He's the bait, and bait should look its best.",
         "Tobi gets himself a coffee from the Bordbistro and strolls down the train like a man looking for the toilet. Wagen 7. Herr Klein sits by the window with his Pittermännchen on his lap, smugger than ever, surrounded by Köbes pretending to read newspapers. As far as Herr Klein knows, his bluff worked. The Cologne photo, the \"decoy\" booking: by now Tobi must think he's long gone. Nobody is looking for him on this train, and if anyone were, there are six Köbes between him and the aisle. Tobi takes a seat two rows behind.",
         "Tobi doesn't wait. Herr Becher goes in, full to the brim, and takes the seat opposite Herr Klein. Herr Klein stares. An old, scratched Altbier glass, on his way home for Christmas. Retired. Harmless. Beneath him. He sneers. He can't help himself. And while he's sneering, Tobi swaps the barrels.",
         "Then the train brakes hard. <em>„Verzögerung im Betriebsablauf.\"</em> Both barrels roll down the aisle, and for one horrible moment nobody knows which is which.",
@@ -645,7 +663,7 @@ window.HEIST = {
         "Overnight, the board at the Uerige has been turned round. The network passes on the other side, just two words: <span class=\"stamp\">hütt Sticke</span> Today, the secret. Today, we strike.",
         "Berlin Hbf. The ICE is late, of course, and when it finally rolls in, the carriages are in reverse order, of course, so half the platform has to run the length of the train with their suitcases. Tobi doesn't mind. Somewhere on this train sits Herr Klein, 0.2 litres, with the Spirit in a barrel on his lap.",
         "You find your seats, stow your bags, the doors beep, and Berlin starts sliding past the window. Wagen 7 is a few carriages down.",
-        "Herr Becher is already on board. He doesn't travel in bags. He went ahead the old way, glass to glass through the network, and spent the night on the shelf in the Bordbistro, polished and filled with Christmas Altbier. He's the bait, and bait should look its best.",
+        "Herr Becher is already on board. He doesn't travel in bags. Glasses don't travel, as a rule. For the Spirit, he made an exception. He went ahead the old way, glass to glass through the network, and spent the night on the shelf in the Bordbistro, polished and filled with Christmas Altbier. He's the bait, and bait should look its best.",
         "Tobi gets himself a coffee from the Bordbistro and strolls down the train like a man looking for the toilet. Wagen 7. Herr Klein sits by the window with his Pittermännchen on his lap, smugger than ever, surrounded by Köbes pretending to read newspapers. As far as Herr Klein knows, his bluff worked. The Cologne photo, the \"decoy\" booking: by now Tobi must think he's long gone. Nobody is looking for him on this train, and if anyone were, there are six Köbes between him and the aisle. Tobi takes a seat two rows behind. The goulash is in his bag, still warm-ish.",
         "Tobi doesn't wait. Herr Becher goes in, full to the brim, and takes the seat opposite Herr Klein. Herr Klein stares. An old, scratched Altbier glass, on his way home for Christmas. Retired. Harmless. Beneath him. He sneers. He can't help himself. And while he's sneering, Tobi swaps the barrels.",
         "Then the train brakes hard. <em>„Verzögerung im Betriebsablauf.\"</em> Both barrels roll down the aisle, and for one horrible moment nobody knows which is which.",
@@ -661,7 +679,7 @@ window.HEIST = {
         "Overnight, the board at the Uerige has been turned round. The network passes on the other side, just two words: <span class=\"stamp\">hütt Sticke</span> Today, the secret. Today, we strike.",
         "Berlin Hbf. The ICE is late, of course, and when it finally rolls in, the carriages are in reverse order, of course, so half the platform has to run the length of the train with their suitcases. Tobi doesn't mind. Somewhere on this train sits Herr Klein, 0.2 litres, with the Spirit in a barrel on his lap.",
         "You find your seats, stow your bags, the doors beep, and Berlin starts sliding past the window. Wagen 7 is a few carriages down.",
-        "Herr Becher is already on board. He doesn't travel in bags. He went ahead the old way, glass to glass through the network, and spent the night on the shelf in the Bordbistro, polished and filled with Christmas Altbier. He's the bait, and bait should look its best.",
+        "Herr Becher is already on board. He doesn't travel in bags. Glasses don't travel, as a rule. For the Spirit, he made an exception. He went ahead the old way, glass to glass through the network, and spent the night on the shelf in the Bordbistro, polished and filled with Christmas Altbier. He's the bait, and bait should look its best.",
         "Tobi gets himself a coffee from the Bordbistro and strolls down the train like a man looking for the toilet. Wagen 7. Herr Klein sits by the window with his Pittermännchen on his lap, smugger than ever, surrounded by Köbes pretending to read newspapers. As far as Herr Klein knows, his bluff worked. The Cologne photo, the \"decoy\" booking: by now Tobi must think he's long gone. Nobody is looking for him on this train, and if anyone were, there are six Köbes between him and the aisle. Tobi takes a seat two rows behind.",
         "Herr Becher takes a table across the aisle from Herr Klein, full to the brim, minding his own business. Herr Klein glances over and dismisses him at once: an old, scratched Altbier glass on his way home for Christmas. Retired. Harmless. Tobi waits. Wolfsburg comes and goes. Then Hannover. Then the moment comes rattling down the aisle: the minibar trolley, pushed by a trainee who is serving everything wrong. Coffee in a beer cup. A beer without a coaster.",
         "A Köbes cannot watch a drink being served badly. Every Köbes in Wagen 7 folds his newspaper and gets up to help.",
@@ -675,7 +693,7 @@ window.HEIST = {
         "Overnight, the board at the Uerige has been turned round. The network passes on the other side, just two words: <span class=\"stamp\">hütt Sticke</span> Today, the secret. Today, we strike.",
         "Berlin Hbf. The ICE is late, of course, and when it finally rolls in, the carriages are in reverse order, of course, so half the platform has to run the length of the train with their suitcases. Tobi doesn't mind. Somewhere on this train sits Herr Klein, 0.2 litres, with the Spirit in a barrel on his lap.",
         "You find your seats, stow your bags, the doors beep, and Berlin starts sliding past the window. Wagen 7 is a few carriages down.",
-        "Herr Becher is already on board. He doesn't travel in bags. He went ahead the old way, glass to glass through the network, and spent the night on the shelf in the Bordbistro, polished and filled with Christmas Altbier. He's the bait, and bait should look its best.",
+        "Herr Becher is already on board. He doesn't travel in bags. Glasses don't travel, as a rule. For the Spirit, he made an exception. He went ahead the old way, glass to glass through the network, and spent the night on the shelf in the Bordbistro, polished and filled with Christmas Altbier. He's the bait, and bait should look its best.",
         "Tobi gets himself a coffee from the Bordbistro and strolls down the train like a man looking for the toilet. Wagen 7. Herr Klein sits by the window with his Pittermännchen on his lap, smugger than ever, surrounded by Köbes pretending to read newspapers. As far as Herr Klein knows, his bluff worked. The Cologne photo, the \"decoy\" booking: by now Tobi must think he's long gone. Nobody is looking for him on this train, and if anyone were, there are six Köbes between him and the aisle. Tobi takes a seat two rows behind. The goulash is in his bag, still warm-ish.",
         "Herr Becher takes a table across the aisle from Herr Klein, full to the brim, minding his own business. Herr Klein glances over and dismisses him at once: an old, scratched Altbier glass on his way home for Christmas. Retired. Harmless. Tobi waits. Wolfsburg comes and goes. Then Hannover. Then the moment comes rattling down the aisle: the minibar trolley, pushed by a trainee who is serving everything wrong. Coffee in a beer cup. A beer without a coaster.",
         "A Köbes cannot watch a drink being served badly. Every Köbes in Wagen 7 folds his newspaper and gets up to help.",
